@@ -6,7 +6,7 @@ Personal decision-making and life management tools.
 
 - [工具箱首頁](https://billwangch-ailab.github.io/life-toolkit/)
 - [時間成本與決策效益計算器](https://billwangch-ailab.github.io/life-toolkit/calculators/decision_roi.html)
-- [決策 SOP](sop/decision_making.md)
+- [決策指南](https://billwangch-ailab.github.io/life-toolkit/sop/decision_making.html) · [Markdown 原文](sop/decision_making.md)
 
 ## 使用與功能
 
@@ -36,7 +36,8 @@ Personal decision-making and life management tools.
 - `index.html`：工具首頁，新增真實工具時加入連結卡片。
 - `calculators/decision_roi.html`：計算器。
 - `assets/`：共用樣式、主題、純計算模型與介面邏輯。
-- `sop/decision_making.md`：決策流程。
+- `sop/decision_making.html`：正式決策指南閱讀頁，附步驟導覽與計算器入口。
+- `sop/decision_making.md`：可下載的決策流程原文。
 - `tests/decision-model.test.cjs`：公式與輸入邊界測試。
 
 ## 驗證
